@@ -1,0 +1,25 @@
+:root {
+  --navy: #12263a;
+  --navy-2: #1c3a55;
+  --navy-line: #2b4760;
+  --nav-text: #c8d3dd;
+  --green: #1f6b57;
+  --green-dark: #17554a;
+  --bg: #f5f6f7;
+  --card: #ffffff;
+  --line: #e2e6e9;
+  --ink: #16222d;
+  --muted: #6b7884;
+  --amber-bg: #fdecc8;
+  --amber: #8a5a00;
+  --orange: #b4531a;
+  --ok-bg: #dff0e5;
+  --ok: #1f6b45;
+  --red-bg: #fbe1df;
+  --red: #a12a22;
+  --grey-bg: #eceff1;
+  --radius: 8px;
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --sidebar-w: 206px;
+}
